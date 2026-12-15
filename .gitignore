@@ -2,3 +2,7 @@
 bin/
 *.class
 .metadata/
+
+bin/
+*.class
+.metadata/
